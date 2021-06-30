@@ -8,7 +8,7 @@ Tips and Tricks
 1. All resources to be in namespace http://terminology.hl7.org.au/
    1. Code systems in http://terminology.hl7.org.au/CodeSystem/
    1. Value sets in http://terminology.hl7.org.au/ValueSet/
-1. An value set defined as basically the implicit code system should share same name, id, title, and only be differentiated by the namespace in the url.
+1. A value set defined as basically the implicit code system should share same name, id, title, and only be differentiated by the namespace in the url.
 1. All resources should have a registered OID as the identifier
 1. All resources should declare conformance to the applicable shareable resource profile:
    - http://hl7.org/fhir/StructureDefinition/shareablevalueset
