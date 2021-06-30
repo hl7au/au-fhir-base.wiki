@@ -12,6 +12,7 @@ Tips and Tricks
 
 ### Conventions for extending a core (or external) terminology in Australia
 _Example core code system: ActCode http://terminology.hl7.org/CodeSystem/v3-ActCode_
+
 _Example core value set that is extended: ActEncounterCode http://terminology.hl7.org/ValueSet/v3-ActEncounterCode_
 
 The AU code system that defines the AU local codes to:
@@ -19,7 +20,7 @@ The AU code system that defines the AU local codes to:
 * convention for url: ```<hl7 au namespace>/<external value set>/<external code system id>``` e.g. http://terminology.hl7.org.au/CodeSystem/v3-ActCode
 * convention for name: ```<external code system name>AU``` e.g. ActCodeAU
 * convention for title: ```<external code system title> AU``` e.g. ActCode AU
-* convention for description: ""
+* convention for description: ```Extended concept codes for <insert human description> for use in an Australian context.``` e.g. Extended concept codes for act coding for use in an Australian context.
 * Local AU concepts to be defined in same convention as code system being extended e.g. all caps or all lowercase or …
 
 The AU value set that extends an external value set by adding AU local codes:
