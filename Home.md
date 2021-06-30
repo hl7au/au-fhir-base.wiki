@@ -15,17 +15,17 @@ _Example core code system: ActCode http://terminology.hl7.org/CodeSystem/v3-ActC
 _Example core value set that is extended: ActEncounterCode http://terminology.hl7.org/ValueSet/v3-ActEncounterCode_
 
 The AU code system that defines the AU local codes to:
-* convention for id: "au-<external code system id>" e.g. au-v3-ActCode
-* convention for url: "<hl7 au namespace>/<external value set>/<external code system id>" e.g. http://terminology.hl7.org.au/CodeSystem/v3-ActCode
-* convention for name: "<external code system name>AU" e.g. ActCodeAU
-* convention for title: "<external code system title> AU" e.g. ActCode AU
+* convention for id: ```au-<external code system id>``` e.g. au-v3-ActCode
+* convention for url: ```<hl7 au namespace>/<external value set>/<external code system id>``` e.g. http://terminology.hl7.org.au/CodeSystem/v3-ActCode
+* convention for name: ```<external code system name>AU``` e.g. ActCodeAU
+* convention for title: ```<external code system title> AU``` e.g. ActCode AU
 * convention for description: ""
 * Local AU concepts to be defined in same convention as code system being extended e.g. all caps or all lowercase or …
 
 The AU value set that extends an external value set by adding AU local codes:
-* convention for id: "au-<external value set id>-extended" e.g. au-v3-ActEncounterCode-extended
-* convention for url: "<hl7 au namespace>/<external value set>-extended" e.g. http://terminology.hl7.org.au/ValueSet/v3-ActEncounterCode-extended
-* convention for name: "<external value set name>AUExtended" e.g. ActEncounterCodeAUExtended
-* convention for title: "<external value set title>- AU Extended" e.g. ActEncounterCode AU Extended
-* convention for description: "<external value set title> extended for use in an Australian context."
+* convention for id: ```au-<external value set id>-extended``` e.g. au-v3-ActEncounterCode-extended
+* convention for url: ```<hl7 au namespace>/<external value set>-extended``` e.g. http://terminology.hl7.org.au/ValueSet/v3-ActEncounterCode-extended
+* convention for name: ```<external value set name>AUExtended``` e.g. ActEncounterCodeAUExtended
+* convention for title: ```<external value set title>- AU Extended``` e.g. ActEncounterCode AU Extended
+* convention for description: ```<external value set title> extended for use in an Australian context.```
 * Composed of core value set plus additional codes
