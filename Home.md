@@ -11,7 +11,7 @@ Tips and Tricks
 1. An value set defined as basically the implicit code system should share same name, id, title, and only be differentiated by the namespace in the url.
 
 ### Conventions for extending a core (or external) terminology in Australia
-_Example core code system: ActCode http://terminology.hl7.org/CodeSystem/v3-ActCode _
+_Example core code system: ActCode http://terminology.hl7.org/CodeSystem/v3-ActCode_
 _Example core value set that is extended: ActEncounterCode http://terminology.hl7.org/ValueSet/v3-ActEncounterCode_
 
 The AU code system that defines the AU local codes to:
