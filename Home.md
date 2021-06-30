@@ -4,4 +4,25 @@ Tips and Tricks
 * Manual XML: Forge sometimes drops cardinality of extensions (0..*) so need to manually add <max value="1"/>
 
 
+## Terminology resource conventions
+1. All resources to be in namespace http://terminology.hl7.org.au/
+   1. Code systems in http://terminology.hl7.org.au/CodeSystem/
+   1. Value sets in http://terminology.hl7.org.au/ValueSet/
+1. An value set defined as basically the implicit code system should share same name, id, title, and only be differentiated by the namespace in the url.
 
+### Conventions for extending a core (or external) terminology in Australia
+The AU code system that defines the AU local codes to:
+* convention for id: "au-<external code system id>" e.g. au-v3-ActEncounterCode
+* convention for url: e.g. http://terminology.hl7.org.au/CodeSystem/v3-ActEncounterCode
+* convention for name: "<external code system name>AU"
+* convention for title: "<external code system title>AU"
+* convention for description: ""
+* Local AU concepts to be defined in same convention as code system being extended e.g. all caps or all lowercase or …
+
+The AU value set that extends the external value set by adding the AU local codes:
+* convention for id: "au-<external value set id>-extended" e.g. au-v3-ActEncounterCode-extended
+* convention for url: "<hl7 au namespace>/<external value set>-extended" e.g. http://terminology.hl7.org.au/ValueSet/v3-ActEncounterCode-extended
+* convention for name: "<external value set name>AUExtended"
+* convention for title: "<external value set title>- AU Extended"
+* convention for description: "<external value set title> extended for use in an Australian context."
+* Composed of core value set plus additional codes
