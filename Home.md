@@ -31,6 +31,6 @@ The AU value set that extends an external value set by adding AU local codes:
 * convention for id: ```au-<external value set id>-extended``` e.g. au-v3-ActEncounterCode-extended
 * convention for url: ```<hl7 au namespace>/<external value set id>-extended``` e.g. http://terminology.hl7.org.au/ValueSet/v3-ActEncounterCode-extended
 * convention for name: ```<external value set name>AUExtended``` e.g. ActEncounterCodeAUExtended
-* convention for title: ```<external value set title> - AU Extended``` e.g. ActEncounterCode AU Extended
+* convention for title: ```<external value set title> - AU Extended``` e.g. ActEncounterCode AU - Extended
 * convention for description: ```<external value set title> extended for use in an Australian context.```
 * Composed of core value set plus additional codes
