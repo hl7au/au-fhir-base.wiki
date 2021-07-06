@@ -47,12 +47,12 @@ _Example HL7 AU value set for the HL7 AU publication of an external code system:
 HL7 AU publication of an external code system to:
 * convention for id: ```<something meaningful>-external``` e.g. gtin-external
 * convention for url: ```<code system owner defined url>``` e.g. http://www.gs1.org/gtin
-* convention for name: ```<external code system name>External``` e.g. GTINExternal
+* convention for name: ```<external code system name>``` e.g. GTIN
 * convention for title: ```<meaningful title>``` e.g. GTIN
 * convention for publisher: ```<owner of the code system>``` e.g. GS1
 * convention for contact: ```<include url for the publisher>``` e.g. https://www.gs1au.org/
 * convention for the copyright: ```Copyright (c) <owner organisation>``` e.g. Copyright (c) GS1; Copyright (c) MIMS Australia Pty Ltd; Copyright (c) Department of Health, Commonwealth of Australia
-* convention for description: ```HL7 AU representation of the <insert human description> code system published by <publisher>. This is not the canonical publication of this code system nor it is intended to be publication on behalf of the <publisher>. For the complete content of the code system contact the publisher.”.
+* convention for description: ```This CodeSystem resource represents the <insert> code system published by <insert name>. <insert some meaningful description here if available>. This is not the canonical publication of this code system nor it is intended to be publication on behalf of the Department of Health. For the complete content of the code system contact the publisher.”.
 * convention for jurisdiction: jurisdiction is not to be included 
 
 HL7 AU value set for the HL7 AU publication of an external code system:
@@ -60,4 +60,4 @@ HL7 AU value set for the HL7 AU publication of an external code system:
 * convention for url: ```<hl7 au namespace>/<id>``` e.g. http://terminology.hl7.org.au/ValueSet/gtin
 * convention for name: ```<something meaningful>``` e.g. GTIN  
 * convention for title: ```<something meaningful> ``` e.g. GTIN 
-* convention for description: ```<value set title> value set includes values from the <code system title> code system.``` e.g. Global Trade Item Number (GTIN) value set includes values from the Global Trade Item Number (GTIN) code system.
+* convention for description: ```The <insert title> value set includes all values from <code system> published by <insert publisher>. Further details can be found at <insert link>.
