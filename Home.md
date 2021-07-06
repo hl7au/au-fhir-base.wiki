@@ -36,18 +36,15 @@ The AU value set that extends an external value set by adding AU local codes:
 * Composed of core value set plus additional codes
 
 ## Conventions for representing external terminology in Australia
-_Example external code system: GTIN http://www.gs1.org/gtin_
-
-_Example external value set: GTIN for Medicines http://terminology.hl7.org.au/ValueSet/gtin_
+_Example HL7 AU publication of an external code system: GTIN http://www.gs1.org/gtin_
+_Example HL7 AU value set for the HL7 AU publication of an external code system: GTIN for Medicines http://terminology.hl7.org.au/ValueSet/gtin_
 
 ### Terminology resource conventions
-1. Value sets to be in the namespace http://terminology.hl7.org.au/ValueSet/ when needed
-1. All resources should have a registered OID as the identifier
 1. Resources cannot declare conformance to the applicable shareable resource profile:
    - http://hl7.org/fhir/StructureDefinition/shareablevalueset
    - http://hl7.org/fhir/StructureDefinition/shareablecodesystem
 
-If the AU code system representation of an external code system is needed, the following conventions apply:
+HL7 AU publication of an external code system to:
 * convention for id: ```<something meaningful>-external``` e.g. gtin-external
 * convention for url: ```<code system owner defined url>``` e.g. http://www.gs1.org/gtin
 * convention for name: ```<external code system name>External``` e.g. GTINExternal
@@ -58,7 +55,7 @@ If the AU code system representation of an external code system is needed, the f
 * convention for description: ```HL7 AU representation of the <insert human description> code system published by <publisher>. This is not the canonical publication of this code system nor it is intended to be publication on behalf of the <publisher>. For the complete content of the code system contact the publisher.”.
 * convention for jurisdiction: jurisdiction is not to be included 
 
-The AU value set that includes :
+HL7 AU value set for the HL7 AU publication of an external code system:
 * convention for id: ```<something meaningful>``` e.g. gtin
 * convention for url: ```<hl7 au namespace>/<id>``` e.g. http://terminology.hl7.org.au/ValueSet/gtin
 * convention for name: ```<something meaningful>``` e.g. GTIN  
