@@ -48,7 +48,7 @@ HL7 AU publication of an external code system to:
 * convention for id: ```<something meaningful>-external``` e.g. gtin-external
 * convention for url: ```<code system owner defined url>``` e.g. http://www.gs1.org/gtin
 * convention for name: ```<external code system name>External``` e.g. GTINExternal
-* convention for title: ```<meaningful title> (External)``` e.g. GTIN (External)
+* convention for title: ```<meaningful title>``` e.g. GTIN
 * convention for publisher: ```<owner of the code system>``` e.g. GS1
 * convention for contact: ```<include url for the publisher>``` e.g. https://www.gs1au.org/
 * convention for the copyright: ```Copyright (c) <owner organisation>``` e.g. Copyright (c) GS1; Copyright (c) MIMS Australia Pty Ltd; Copyright (c) Department of Health, Commonwealth of Australia
