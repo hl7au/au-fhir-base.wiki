@@ -34,3 +34,31 @@ The AU value set that extends an external value set by adding AU local codes:
 * convention for title: ```<external value set title> - AU Extended``` e.g. ActEncounterCode - AU Extended
 * convention for description: ```<external value set title> extended for use in an Australian context.```
 * Composed of core value set plus additional codes
+
+### Conventions for representing external terminology in Australia
+_Example external code system: GTIN http://www.gs1.org/gtin_
+
+_Example external value set: GTIN for Medicines http://terminology.hl7.org.au/ValueSet/gtin_
+
+## Terminology resource conventions
+1. Code systems are not to be in the namespace http://terminology.hl7.org.au
+1. Value sets to be in the namespace http://terminology.hl7.org.au/ValueSet/ 
+1. A value set defined as basically the implicit code system should share same name, id, title, and only be differentiated by the namespace in the url.
+1. All resources should have a registered OID as the identifier
+1. Resources should not declare conformance to the applicable shareable resource profile:
+   - http://hl7.org/fhir/StructureDefinition/shareablevalueset
+   - http://hl7.org/fhir/StructureDefinition/shareablecodesystem
+
+The AU code system representation of an external code system:
+* convention for id: ```<external code system id>``` e.g. gtin
+* convention for url: ```<external code system url>``` e.g. http://www.gs1.org/gtin
+* convention for name: ```<external code system name>External``` e.g. GTINExternal
+* convention for title: ```<external code system title> (External)``` e.g. GTIN (External)
+* convention for description: ```HL7 AU representation of the <insert human description> code system developed/published by <insert name here>.This is not the canonical publication nor it is intended to be publication on behalf of the <insert name here>.”.
+
+The AU value set that includes :
+* convention for id: ```<external code system id>``` e.g. gtin
+* convention for url: ```<hl7 au namespace>/<external code system id>``` e.g. http://terminology.hl7.org.au/ValueSet/gtin
+* convention for name: ```<external value set name>AUExtended``` e.g. ActEncounterCodeAUExtended
+* convention for title: ```<external value set title> - AU Extended``` e.g. ActEncounterCode - AU Extended
+* convention for description: ```<external value set title> extended for use in an Australian context.```
