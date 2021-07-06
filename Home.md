@@ -54,7 +54,7 @@ If the AU code system representation of an external code system is needed, the f
 * convention for title: ```<meaningful title> (External)``` e.g. GTIN (External)
 * convention for publisher: ```<owner of the code system>``` e.g. GS1
 * convention for contact: ```<include url for the publisher>``` e.g. https://www.gs1au.org/
-* convention for the copyright: ```<>``` e.g. https://www.gs1au.org/
+* convention for the copyright: ```<owner organisation>``` e.g. Copyright (c) GS1; Copyright (c) MIMS Australia Pty Ltd; Copyright (c) Department of Health, Commonwealth of Australia
 * convention for description: ```HL7 AU representation of the <insert human description> code system published by <publisher>. This is not the canonical publication of this code system nor it is intended to be publication on behalf of the <publisher>. For the complete content of the code system contact the publisher.”.
 
 The AU value set that includes :
