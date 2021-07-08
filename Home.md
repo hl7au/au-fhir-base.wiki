@@ -45,19 +45,19 @@ _Example HL7 AU value set for the HL7 AU publication of an external code system:
    - http://hl7.org/fhir/StructureDefinition/shareablecodesystem
 
 HL7 AU publication of an external code system to:
-* convention for id: ```<something meaningful>-external``` e.g. gtin-external
-* convention for url: ```<code system owner defined url>``` e.g. http://www.gs1.org/gtin
-* convention for name: ```<external code system name>``` e.g. GTIN
-* convention for title: ```<meaningful title>``` e.g. GTIN
-* convention for publisher: ```<owner of the code system>``` e.g. GS1
-* convention for contact: ```<include url for the publisher>``` e.g. https://www.gs1au.org/
-* convention for the copyright: ```Copyright (c) <owner organisation>``` e.g. Copyright (c) GS1; Copyright (c) MIMS Australia Pty Ltd; Copyright (c) Department of Health, Commonwealth of Australia
-* convention for description: ```This CodeSystem resource represents the <insert> code system published by <insert name>. <insert some meaningful description here if available>. This is not the canonical publication of this code system nor it is intended to be publication on behalf of the Department of Health. For the complete content of the code system contact the publisher.”.
+* convention for id: ```<something meaningful>-external``` e.g. mims-external
+* convention for url: ```<code system owner defined url>``` e.g. http://www.mims.com.au/codes
+* convention for name: ```<external code system name>``` e.g. MIMS
+* convention for title: ```<meaningful title>``` e.g. Monthly Index of Medical Specialties (MIMS)
+* convention for publisher: ```<owner of the code system>``` e.g. MIMS Australia
+* convention for contact: ```<include url for the publisher>``` e.g. https://www.mims.com.au
+* convention for the copyright: ```Copyright (c) <owner organisation>``` e.g. Copyright (c) MIMS Australia Pty Ltd; Copyright (c) Department of Health, Commonwealth of Australia
+* convention for description: ```This CodeSystem resource represents the <insert> code system published by <insert name>. <insert some meaningful description here if available>. This is not the canonical publication of this code system nor it is intended to be publication on behalf of the <owner of the code system>. For the complete content of the code system contact the publisher.
 * convention for jurisdiction: jurisdiction is not to be included 
 
 HL7 AU value set for the HL7 AU publication of an external code system:
-* convention for id: ```<something meaningful>``` e.g. gtin
-* convention for url: ```<hl7 au namespace>/<id>``` e.g. http://terminology.hl7.org.au/ValueSet/gtin
-* convention for name: ```<something meaningful>``` e.g. GTIN  
-* convention for title: ```<something meaningful> ``` e.g. GTIN 
+* convention for id: ```<something meaningful>``` e.g. mims
+* convention for url: ```<hl7 au namespace>/<id>``` e.g. http://terminology.hl7.org.au/ValueSet/mims
+* convention for name: ```<something meaningful, match code system name where possible>``` e.g. MIMS
+* convention for title: ```<something meaningful, match code system title where possible> ``` e.g. MIMS 
 * convention for description: ```The <insert title> value set includes all values from <code system> published by <insert publisher>. Further details can be found at <insert link>.
