@@ -62,7 +62,7 @@ HL7 AU value set for the HL7 AU publication of an external code system:
 * convention for title: ```<something meaningful, match code system title where possible> ``` e.g. MIMS 
 * convention for description: ```The <insert title> value set includes all values from <code system> published by <insert publisher>. Further details can be found at <insert link>.
 
-## Principles around Identifier data type
+## Identifier data type profile conventions
 1. type is mandatory - mandating type is appropriate for profiles for 'well formed' identifiers
 1. every Identifier data type profile shall have guidance on the coding of type:
    * a fixed code in structure, or
