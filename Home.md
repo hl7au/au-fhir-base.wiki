@@ -74,12 +74,7 @@ HL7 AU value set for the HL7 AU publication of an external code system:
    1. code will be fixed by pattern
    1. coding will not be restricted to 1..1 as this is too restrictive
 1. text should not be constrained in all real world identifier profiles as per [Identifier data type profiles :: remove fixed value of type.text in all real world identifier profiles #471](https://github.com/hl7au/au-fhir-base/issues/471)
-
-### Principles around Identifier system & value cardinality
-All profiles that define identifier types (rather than special cases) should mandate system and value.
-
-### Principles around assigner
-Local identifiers (e.g. Employee Number, Local Prescription Number) should provide guidance on assigner:
-
-1. Mandating this assigner only appropriate for profiles for 'well formed' identifiers - otherwise assigner should be optional
-1. assigner.display should be mandated in either case as the agreed base means of providing this information (the Reference type is too open to leave unconstrained)
+1. All profiles that define identifier types (rather than special cases) should mandate system and value.
+1. Local identifiers (e.g. Employee Number, Local Prescription Number) should provide guidance on assigner:
+   1. Mandating this assigner only appropriate for profiles for 'well formed' identifiers - otherwise assigner should be optional
+   1. assigner.display should be mandated in either case as the agreed base means of providing this information (the Reference type is too open to leave unconstrained)
