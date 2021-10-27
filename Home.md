@@ -1,4 +1,9 @@
-Tips and Tricks
+## Contents
+* [Terminology resource conventions](https://github.com/hl7au/au-fhir-base/wiki#terminology-resource-conventions)
+* [Conventions for representing external terminology in Australia](https://github.com/hl7au/au-fhir-base/wiki#conventions-for-representing-external-terminology-in-australia)
+* [Identifier data type profile conventions](https://github.com/hl7au/au-fhir-base/wiki#identifier-data-type-profile-conventions)
+
+## Tips and Tricks
 
 * Manual XML: slice by type on non-repeating element need to add cardinality <max value="1"/> for IG build
 * Manual XML: Forge sometimes drops cardinality of extensions (0..*) so need to manually add <max value="1"/>
