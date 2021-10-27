@@ -61,3 +61,25 @@ HL7 AU value set for the HL7 AU publication of an external code system:
 * convention for name: ```<something meaningful, match code system name where possible>``` e.g. MIMS
 * convention for title: ```<something meaningful, match code system title where possible> ``` e.g. MIMS 
 * convention for description: ```The <insert title> value set includes all values from <code system> published by <insert publisher>. Further details can be found at <insert link>.
+
+## Principles around Identifier data type
+1. type is mandatory - mandating type is appropriate for profiles for 'well formed' identifiers
+1. every Identifier data type profile shall have guidance on the coding of type:
+   * a fixed code in structure, or
+   * a required binding either to [hl7VS-identifierType - AU Extended](http://build.fhir.org/ig/hl7au/au-fhir-base/ValueSet-au-v2-0203-extended.html) value set or to a subset such as [DVA Entitlement](http://build.fhir.org/ig/hl7au/au-fhir-base/ValueSet-dva-entitlement.html)
+   * if the required binding is the wide [hl7VS-identifierType - AU Extended](http://build.fhir.org/ig/hl7au/au-fhir-base/ValueSet-au-v2-0203-extended.html) value set then there shall be a preferred code in Usage Notes (only applies to ABN, ARBN, ACN)
+1. if a fixed code is present:
+   1. it shall be from the required [hl7VS-identifierType - AU Extended](http://build.fhir.org/ig/hl7au/au-fhir-base/ValueSet-au-v2-0203-extended.html) value set
+   1. shall not have the 'required binding' present as it is already satisfied by the fixed code
+   1. code will be fixed by pattern
+   1. coding will not be restricted to 1..1 as this is too restrictive
+1. text should not be constrained in all real world identifier profiles as per [Identifier data type profiles :: remove fixed value of type.text in all real world identifier profiles #471](https://github.com/hl7au/au-fhir-base/issues/471)
+
+### Principles around Identifier system & value cardinality
+All profiles that define identifier types (rather than special cases) should mandate system and value.
+
+### Principles around assigner
+Local identifiers (e.g. Employee Number, Local Prescription Number) should provide guidance on assigner:
+
+1. Mandating this assigner only appropriate for profiles for 'well formed' identifiers - otherwise assigner should be optional
+1. assigner.display should be mandated in either case as the agreed base means of providing this information (the Reference type is too open to leave unconstrained)
