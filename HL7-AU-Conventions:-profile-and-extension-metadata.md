@@ -1,7 +1,7 @@
 The following conventions apply to all HL7 AU StructureDefinition resources for standard profiles (of resources and datatypes) as well as extensions. 
 
 **StructureDefinition intro.md conventions**
-* The first line has **<profile title>** and then the FMM level with its link to guidance.html
+* The first line has **`<profile title>`** and then the FMM level with its link to guidance.html
 * eg **AU Diagnostic Observation**  *[[FMM Level 0](guidance.html)]*
 * note that new profiles will always have a FMM level of 0
 * And note - do not include the word "Profile" after the profile title
