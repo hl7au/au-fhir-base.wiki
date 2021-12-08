@@ -1,3 +1,4 @@
+# Invariants conventions
 The following conventions apply to all invariants within HL7 AU profiles (of resources and datatypes).
 
 | element       | include       | convention    |
@@ -12,3 +13,11 @@ The following conventions apply to all invariants within HL7 AU profiles (of res
 * `'inv-'<abbreviation of slice name>'-length'` e.g. _inv-asic-abn-length_ - replace with _inv-asic-abn-0_
 * `'inv-'<abbreviation of slice name>'-'<use case>` e.g. _inv-dva-number-gold_, _inv-amt-tpuu_ - replace with _inv-dva-number-0_, _inv-amt-0_
 * `'inv-'<something random>` e.g. _inv-ahpra-value-id-0_, _inv-ahpra-qual-value-0_
+
+
+# Slice conventions
+| element       | include       | convention    |
+| ------------- | ------------- | ------------- |
+| sliceName | yes | Short name in lower camel case;<br /> for slices of identifier the name SHOULD use an abbreviated common name of the type of identifier, e.g. abn, ihiNumber, nataAccreditation<br /> for slices of coding or CodeableConcept the name SHOULD use an abbreviated common name of the set of values set, e.g. pbs, amt or airVaccineCode<br /> when the set of values all come from SNOMED CT "snomed" SHOULD be prepended to the normal slice name, e.g. snomedFinding or snomedRoute |
+| [element.constraint.severity](http://hl7.org/fhir/elementdefinition-definitions.html#ElementDefinition.constraint.severity) | yes | Use `'error'` (unless 'warning' is specifically required) |
+| short | yes | A title of the slice in title case.<br /> examples include: National Individual Healthcare Identifier (IHI), Commonwealth Seniors Health Card Number, PBS Item Code,  SNOMED CT Additional Instruction and Route of Administration (SNOMED CT), Air Vaccine |
