@@ -4,4 +4,4 @@
    * [Identifier data type profile conventions](https://github.com/hl7au/au-fhir-base/wiki#identifier-data-type-profile-conventions)
 * StructureDefinition conventions
   * [Profile conventions](https://github.com/hl7au/au-fhir-base/wiki/HL7-AU-Conventions:-profile-and-extension-metadata)
-  * [Invariants and slicing](https://github.com/hl7au/au-fhir-base/wiki/HL7-AU-Conventions:-profile-invariants)
+  * [Invariants and slicing](https://github.com/hl7au/au-fhir-base/wiki/HL7-AU-Conventions:-profile-invariants-and-slices)
