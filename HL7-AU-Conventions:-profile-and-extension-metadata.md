@@ -2,8 +2,8 @@ The following conventions apply to all HL7 AU StructureDefinition resources for 
 
 **StructureDefinition intro.md conventions**
 * The first line has **`<profile title>`** and then the FMM level with its link to guidance.html
-* eg **AU Diagnostic Observation**  *[[FMM Level 0](guidance.html)]*
-* note that new profiles will always have a FMM level of 0
+* eg **AU Diagnostic Observation**  *[[DRAFT 0](guidance.html)]*
+* note that new profiles will always have be DRAFT 0
 * And note - do not include the word "Profile" after the profile title
 
 **Resource elements**
@@ -23,7 +23,7 @@ The following conventions apply to all HL7 AU StructureDefinition resources for 
 | [StructureDefinition.date](http://hl7.org/fhir/structuredefinition-definitions.html#StructureDefinition.date)  | yes |The date when the file last modifed & update when determined by the responsible WG|
 | [StructureDefinition.publisher](http://hl7.org/fhir/structuredefinition-definitions.html#StructureDefinition.publisher)  | yes |1) `'Health Level Seven Australia (Patient Administration WG)'`, or<br />2) `'Health Level Seven Australia (Orders and Observations WG)'`, or<br />3) `'Health Level Seven Australia (Medications WG)'`, or<br />4) `'Health Level Seven Australia'` (for content not owned by a working group) |
 | [StructureDefinition.contact](http://hl7.org/fhir/structuredefinition-definitions.html#StructureDefinition.contact)  | yes |* `contact.telecom.system value="url"`<br />* `contact.telecom.value value="http://hl7.com.au"`<br />* `contact.telecom.use value="work"`|
-| [StructureDefinition.description](http://hl7.org/fhir/structuredefinition-definitions.html#StructureDefinition.description)  | yes | 1. if a Base Profile: `'This profile defines a <resource> that localises core concepts, including identifiers and terminology, for use in an Australian context.'`<br />2. Extension: `'This extension applies to the <resource/element/datatype> and is used to indicate/represent ...'`<br />3. Use case profiles `'This profile defines a ... in an Australian context.'` | 
+| [StructureDefinition.description](http://hl7.org/fhir/structuredefinition-definitions.html#StructureDefinition.description)  | yes | 1. if a Base Profile: `'This profile defines a <resource> structure that localises core concepts, including identifiers and terminology, for use in an Australian context.'`<br />2. Extension: `'This extension applies to the <resource/element/datatype> and is used to indicate/represent ...'`<br />3. Use case profiles `'This profile defines a ... in an Australian context.'` | 
 | [StructureDefinition.useContext](http://hl7.org/fhir/structuredefinition-definitions.html#StructureDefinition.useContext)  | no ||
 | [StructureDefinition.jurisdiction](http://hl7.org/fhir/structuredefinition-definitions.html#StructureDefinition.jurisdiction)  | yes | * `jurisdiction.coding.system value="urn:iso:std:iso:3166"`<br />* `jurisdiction.coding.value value="AU"`|
 | [StructureDefinition.purpose](http://hl7.org/fhir/structuredefinition-definitions.html#StructureDefinition.purpose)  | no ||
