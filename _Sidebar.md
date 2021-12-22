@@ -1,5 +1,5 @@
 * [Wiki Home](https://github.com/hl7au/au-fhir-base/wiki)
-   * [Conventions for representing external terminology in Australia](https://github.com/hl7au/au-fhir-base/wiki#terminology-resource-conventions)
+   * [Terminology resource conventions](https://github.com/hl7au/au-fhir-base/wiki#terminology-resource-conventions)
    * [Conventions for representing external terminology in Australia](https://github.com/hl7au/au-fhir-base/wiki#conventions-for-representing-external-terminology-in-australia)
    * [Identifier data type profile conventions](https://github.com/hl7au/au-fhir-base/wiki#identifier-data-type-profile-conventions)
 * StructureDefinition conventions
