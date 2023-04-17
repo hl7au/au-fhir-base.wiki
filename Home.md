@@ -11,7 +11,7 @@
 
 
 ## Terminology resource conventions
-1. All resources to be in namespace http://terminology.hl7.org.au/
+1. All resources to be in the terminology namespace http://terminology.hl7.org.au/
    1. Code systems in http://terminology.hl7.org.au/CodeSystem/
    1. Value sets in http://terminology.hl7.org.au/ValueSet/
 1. A value set defined as basically the implicit code system should share same name, id, title, and only be differentiated by the namespace in the url.
