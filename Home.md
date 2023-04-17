@@ -14,11 +14,17 @@
 1. All resources to be in the terminology namespace http://terminology.hl7.org.au/
    1. Code systems in http://terminology.hl7.org.au/CodeSystem/
    1. Value sets in http://terminology.hl7.org.au/ValueSet/
-1. A value set defined as basically the implicit code system should share same name, id, title, and only be differentiated by the namespace in the url.
 1. All resources should have a registered OID as the identifier
 1. All resources should declare conformance to the applicable shareable resource profile:
    - http://hl7.org/fhir/StructureDefinition/shareablevalueset
    - http://hl7.org/fhir/StructureDefinition/shareablecodesystem
+1. convention for id: ```<something meaningful>``` e.g. medicine-item-change
+1. convention for url: ```<hl7 au namespace>/<id>``` e.g. http://terminology.hl7.org.au/CodeSystem/medicine-item-change
+1. convention for name: ```<something meaningful, match code system name where possible>``` e.g. MedicineItemChange
+1. convention for title: ```<something meaningful, match code system title where possible> ``` e.g. Medicine Item Change
+1. All code system resources should be case insensitive
+1. The 'all codes' value set is to be defined with the same values as the CodeSystem except for url, i.e. should share same name, id, title but the terminology namespace is different. This value is used in CodeSystem.valueSet.
+   1. If an explicit 'effective all codes' value set is required (e.g. 'active' codes only) it shall have a different name and id to the CodeSystem (and therefore different URL to the 'all codes' ValueSet)
 
 ### Conventions for extending a core (or external) terminology in Australia
 _Example core code system: ActCode http://terminology.hl7.org/CodeSystem/v3-ActCode_
@@ -41,14 +47,16 @@ The AU value set that extends an external value set by adding AU local codes:
 * convention for description: ```<external value set title> extended for use in an Australian context.```
 * Composed of core value set plus additional codes
 
-## Conventions for representing external terminology in Australia
-_Example HL7 AU publication of an external code system: GTIN http://www.gs1.org/gtin_
-_Example HL7 AU value set for the HL7 AU publication of an external code system: GTIN for Medicines http://terminology.hl7.org.au/ValueSet/gtin_
+### Conventions for representing external terminology in Australia
 
-### Terminology resource conventions
+Note:
 1. Resources cannot declare conformance to the applicable shareable resource profile:
    - http://hl7.org/fhir/StructureDefinition/shareablevalueset
    - http://hl7.org/fhir/StructureDefinition/shareablecodesystem
+1. Resources may not be able to be define a CodeSystem.valueset depending on agreements to define content within an HL7 Australia specification
+   
+_Example HL7 AU publication of an external code system: GTIN http://www.gs1.org/gtin_
+_Example HL7 AU value set for the HL7 AU publication of an external code system: GTIN for Medicines http://terminology.hl7.org.au/ValueSet/gtin_
 
 HL7 AU publication of an external code system to:
 * convention for id: ```<something meaningful>-external``` e.g. mims-external
