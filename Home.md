@@ -23,7 +23,7 @@
 1. convention for name: ```<something meaningful, match code system name where possible>``` e.g. MedicineItemChange
 1. convention for title: ```<something meaningful, match code system title where possible> ``` e.g. Medicine Item Change
 1. All code system resources should be case insensitive
-1. The 'all codes' value set is to be defined with the same values as the CodeSystem except for url, i.e. should share same name, id, title but the terminology namespace is different. 
+1. The 'all codes' value set is to be defined with the same values as the CodeSystem except that the url will use the value set namespace in the url 'http://terminology.hl7.org.au/ValueSet/' i.e. should share same name, id, title but the url is different. 
    1. This value is used in CodeSystem.valueSet.
    1. If an 'effective all codes' value set is required (e.g. 'active' codes only) it shall have a different name and id to the CodeSystem (and therefore different URL to the 'all codes' ValueSet)
 
