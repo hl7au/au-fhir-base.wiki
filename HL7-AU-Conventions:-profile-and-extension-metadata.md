@@ -1,11 +1,5 @@
 The following conventions apply to all HL7 AU StructureDefinition resources for standard profiles (of resources and datatypes) as well as extensions. 
 
-**StructureDefinition intro.md conventions**
-* The first line has **`<profile title>`** and then the FMM level with its link to guidance.html
-* eg **AU Diagnostic Observation**  *[[DRAFT 0](guidance.html)]*
-* note that new profiles will always have be DRAFT 0
-* And note - do not include the word "Profile" after the profile title
-
 **Resource elements**
 
 | element     | include   | convention          |
@@ -13,9 +7,10 @@ The following conventions apply to all HL7 AU StructureDefinition resources for 
 | filename      |  |`<id>'.xml'` eg  _au-patient.xml_ |
 | [StructureDefinition.id](http://hl7.org/fhir/resource-definitions.html#Resource.id)  | yes | 1) For AU Base profiles: `'au-'<resource type in lower case>` eg _au-organization_ or _au-allergyintollerance_ <br />2) for extensions: `<use case in lower case with hyphens>` eg _no-fixed-address_ <br />3) for other HL7 AU profiles: `'au-'<use case in lower case with hyphens>`; the use case doesn't have any conventions at this point|_allergies-list_, _list-allergies_ or _au-pbs-sponsor-organization_|
 | [StructureDefinition.language](http://hl7.org/fhir/resource-definitions.html#Resource.language)  | no ||
+| [StructureDefinition.extension:structuredefinition-fmm](http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm)  | yes||
 | [StructureDefinition.url](http://hl7.org/fhir/structuredefinition-definitions.html#StructureDefinition.url)  | yes | `'http://hl7.org.au/fhir/StructureDefinition/'<id>` eg _http://hl7.org.au/fhir/StructureDefinition/au-patient_ |
 | [StructureDefinition.identifier](http://hl7.org/fhir/structuredefinition-definitions.html#StructureDefinition.identifier)  | no ||
-| [StructureDefinition.version](http://hl7.org/fhir/structuredefinition-definitions.html#StructureDefinition.version)  | no | Semantic versioning strategy is in place. Versions are currently handled by ig.json |
+| [StructureDefinition.version](http://hl7.org/fhir/structuredefinition-definitions.html#StructureDefinition.version)  | no | Semantic versioning strategy is in place. Versions are currently handled by ig.xml|
 | [StructureDefinition.name](http://hl7.org/fhir/structuredefinition-definitions.html#StructureDefinition.name)  | yes | 1) For AU Base profiles: the format for the name is `<AU><use case><resource-type>`. For example: without use case: where "Base" is the "<use case>" i.e. 'AUBase'<Resource type in upper camel case with Australianised spelling> e.g. _AUBaseOrganisation_ or _AUBaseAllergyIntolerance_ and with use case: 'AU'<a description of the use case in upper camel case>, the use case description does not have to match the id e.g. _AUMedicineList_ or _AUPBSSponsorOrganisation_ or _AUDiagnosticObservation_ <br />2) For extensions: `<a description of the use case in upper camel case>`, the use case description does not have to match the id  e.g. _NoFixedAddress_ |
 | [StructureDefinition.title](http://hl7.org/fhir/structuredefinition-definitions.html#StructureDefinition.title)  | yes | The name with spaces e.g. _No Fixed Address_ |
 | [StructureDefinition.status](http://hl7.org/fhir/structuredefinition-definitions.html#StructureDefinition.status)  | yes |For a new StructureDefinition: 'draft' |
