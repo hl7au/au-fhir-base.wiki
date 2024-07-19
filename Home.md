@@ -37,7 +37,7 @@ The AU code system that defines the AU local codes to:
 * convention for url: ```<hl7 au namespace>/<external code system id>``` e.g. http://terminology.hl7.org.au/CodeSystem/v3-ActCode
 * convention for name: ```<external code system name>AU``` e.g. ActCodeAU
 * convention for title: ```<external code system title> AU``` e.g. ActCode AU
-* convention for description: ```Extended concept codes for <insert human description> for use in an Australian context.``` e.g. Extended concept codes for act coding for use in an Australian context.  Includes HL7 international codes plus Australian additions to create a complete set.
+* convention for description: ```Extended concept codes for <insert human description> for use in an Australian context. Includes HL7 international codes plus Australian additions to create a complete set.``` e.g. Extended concept codes for act coding for use in an Australian context.  Includes HL7 international codes plus Australian additions to create a complete set.
 * Local AU concepts to be defined in same convention as code system being extended e.g. all caps or all lowercase or …
 
 The AU value set that extends an external value set by adding AU local codes:
