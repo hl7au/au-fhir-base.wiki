@@ -5,7 +5,7 @@ The following conventions apply to all HL7 AU StructureDefinition resources for 
 | element     | include   | convention          |
 | ------------- | ------------- | ------------- |
 | filename      |  |`<id>'.xml'` eg  _au-patient.xml_ |
-| [StructureDefinition.id](http://hl7.org/fhir/resource-definitions.html#Resource.id)  | yes | 1) For AU Base profiles: `'au-'<resource type in lower case>` eg _au-organization_ or _au-allergyintollerance_ <br />2) for extensions: `<use case in lower case with hyphens>` eg _no-fixed-address_ <br />3) for other HL7 AU profiles: `'au-'<use case in lower case with hyphens>`; the use case doesn't have any conventions at this point|_allergies-list_, _list-allergies_ or _au-pbs-sponsor-organization_|
+| [StructureDefinition.id](http://hl7.org/fhir/resource-definitions.html#Resource.id)  | yes | 1) For AU Base profiles: `'au-'<resource type in lower case>` eg _au-organization_ or _au-allergyintolerance_ <br />2) for extensions: `<use case in lower case with hyphens>` eg _no-fixed-address_ <br />3) for other HL7 AU profiles: `'au-'<use case in lower case with hyphens>`; the use case doesn't have any conventions at this point|_allergies-list_, _list-allergies_ or _au-pbs-sponsor-organization_|
 | [StructureDefinition.language](http://hl7.org/fhir/resource-definitions.html#Resource.language)  | no ||
 | [StructureDefinition.extension:structuredefinition-fmm](http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm)  | yes||
 | [StructureDefinition.url](http://hl7.org/fhir/structuredefinition-definitions.html#StructureDefinition.url)  | yes | `'http://hl7.org.au/fhir/StructureDefinition/'<id>` eg _http://hl7.org.au/fhir/StructureDefinition/au-patient_ |
