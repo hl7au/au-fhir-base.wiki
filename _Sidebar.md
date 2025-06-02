@@ -7,3 +7,4 @@
 * StructureDefinition conventions
   * [Profile conventions](https://github.com/hl7au/au-fhir-base/wiki/HL7-AU-Conventions:-profile-and-extension-metadata)
   * [Invariants and slicing](https://github.com/hl7au/au-fhir-base/wiki/HL7-AU-Conventions:-profile-invariants-and-slices)
+  * [Additional binding key convention](https://github.com/hl7au/au-fhir-base/wiki/Additional-binding-key-convention)
