@@ -14,7 +14,7 @@
 1. All resources to be in the terminology namespace http://terminology.hl7.org.au/
    1. Code systems in http://terminology.hl7.org.au/CodeSystem/
    1. Value sets in http://terminology.hl7.org.au/ValueSet/
-1. All resources should have a registered OID as the identifier. OIDs are assigned in line with the HL7 AU OID policy, typically once the resource reaches the required maturity level.
+1. All resources should contain a registered OID as the identifier once the resource reaches a maturity level of AFMM1. OIDs are assigned in line with the HL7 AU OID policy, typically once the resource reaches the required maturity level.
 1. All resources should declare conformance to the applicable shareable resource profile:
    - http://hl7.org/fhir/StructureDefinition/shareablevalueset
    - http://hl7.org/fhir/StructureDefinition/shareablecodesystem
