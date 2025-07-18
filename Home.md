@@ -16,8 +16,8 @@
    1. Value sets in http://terminology.hl7.org.au/ValueSet/
 1. All resources should contain a registered OID as the identifier. OIDs are assigned in line with the HL7 AU OID policy, typically once the resource reaches the required maturity level.
 1. All resources should declare conformance to the applicable shareable resource profile:
-   - http://hl7.org/fhir/StructureDefinition/shareablevalueset
-   - http://hl7.org/fhir/StructureDefinition/shareablecodesystem
+   - https://healthterminologies.gov.au/fhir/StructureDefinition/composed-value-set-4
+   - https://healthterminologies.gov.au/fhir/StructureDefinition/complete-code-system-4
 1. convention for id: ```<something meaningful>``` e.g. medicine-item-change
 1. convention for url: ```<hl7 au namespace>/<id>``` e.g. http://terminology.hl7.org.au/CodeSystem/medicine-item-change
 1. convention for name: ```<something meaningful, match code system name where possible>``` e.g. MedicineItemChange
